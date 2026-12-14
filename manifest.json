@@ -1,16 +1,13 @@
 {
   "name": "Muzically",
   "short_name": "Muzically",
-  "start_url": "/Muzically/",
-  "scope": "/Muzically/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
   "icons": [
-    {
-      "src": "/Muzically/icon.jpg",
-      "sizes": "512x512",
-      "type": "image/jpeg"
-    }
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
